@@ -18,6 +18,12 @@ table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #3d1f73;
 .craft{display:grid;grid-template-columns:repeat(3,64px);gap:5px;margin:10px 0}
 .craft div{background:#0b0714;border:1px solid #5b2ea6;border-radius:8px;height:64px;display:flex;align-items:center;justify-content:center;font-size:1.7em;text-align:center}
 .craft small{display:block;font-size:.32em;color:#bbb}
+.recipe{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}
+.recipe .arrow{font-size:2em;color:#2ee6c8}
+.result{background:#241243;border:2px solid #2ee6c8;border-radius:10px;width:76px;height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2em;text-align:center}
+.result small{font-size:.3em;color:#c9f5ec}
+.craft div{flex-direction:column;cursor:help}
+.craft div:hover{border-color:#2ee6c8;background:#241243}
 code{background:#000;border-radius:6px;padding:2px 7px;color:#2ee6c8}
 .tag{display:inline-block;background:#7b2ff7;border-radius:12px;padding:2px 10px;font-size:.85em;margin-right:6px}
 footer{text-align:center;opacity:.7;padding:24px}
@@ -26,7 +32,7 @@ footer{text-align:center;opacity:.7;padding:24px}
 <p class="sub">Crafteos, jefes, 300 mobs, cofres, ruleta y rangos — todo en un sitio</p>
 <div class="ip" onclick="navigator.clipboard&&navigator.clipboard.writeText('zhyraboss.falixsrv.me');this.textContent='✅ ¡IP copiada!'">zhyraboss.falixsrv.me 📋</div>
 <p>Servidor <b>cracked</b>: entra con premium o sin premium. Primera vez: <code>/register &lt;contraseña&gt; &lt;contraseña&gt;</code> · Después: <code>/login &lt;contraseña&gt;</code><br>
-Acepta el resource pack al entrar para ver los modelos 3D. Si está dormido, se despierta en falixnodes.net/startserver.</p>
+Versión: <b>Paper 26.3</b> · Entra con <b>Minecraft 26.3</b>. Acepta el resource pack al entrar para ver los modelos 3D. Si está dormido, se despierta en falixnodes.net/startserver.</p>
 <input id="q" placeholder="🔎 Buscar: TNT, Shenron, llave, ruleta…"></header>
 <nav id="tabs"></nav>
 <main id="main">
@@ -51,21 +57,21 @@ Acepta el resource pack al entrar para ver los modelos 3D. Si está dormido, se 
 
 <section data-t="🧨 Crafteos">
 <div class="card"><h3>🧨 TNT del Eclipse</h3><span class="tag">Crafteo caro</span><span class="tag">Mata a Zhyra</span>
-<div class="craft">
-<div>⬛<small>Obsidiana</small></div><div>🔊<small>Fragmento de eco</small></div><div>⬛<small>Obsidiana</small></div>
+<div class="recipe"><div class="craft">
+<div title="Obsidiana">⬛<small>Obsidiana</small></div><div>🔊<small>Fragmento de eco</small></div><div>⬛<small>Obsidiana</small></div>
 <div>💥<small>Pólvora</small></div><div>🧨<small>TNT</small></div><div>💥<small>Pólvora</small></div>
-<div>⬛<small>Obsidiana</small></div><div>🖤<small>Resto de netherita</small></div><div>⬛<small>Obsidiana</small></div></div>
+<div title="Obsidiana">⬛<small>Obsidiana</small></div><div title="Resto de netherita">🖤<small>Resto de netherita</small></div><div title="Obsidiana">⬛<small>Obsidiana</small></div></div><div class="arrow">➡️</div><div class="result" title="TNT del Eclipse">🧨<small>TNT del Eclipse</small></div></div>
 <p><b>Otras formas de conseguirla:</b> Nocthar suelta 4 al morir · cofres de cueva (10% cobre, 50% plata, 1 segura en oro, 3 en eclipse) · ruleta diaria (3% una, 0,5% tres).</p>
 <p><b>Cómo usarla:</b> colócala como una TNT normal y enciéndela con mechero, redstone o flecha de fuego. Zhyra la aspira, se la traga y le explota dentro. Fuera de su alcance explota como TNT normal y a Zhyra no le hace nada.</p></div>
 
 <div class="card"><h3>🏹 Arco de Fuego</h3><span class="tag">Único que mata a Shenron</span>
 <p>Arco custom de fuego: sus flechas son lo único que hiere a Shenron. Espadas, arcos normales y pociones no le hacen nada.</p>
-<p><b>Cómo conseguirlo:</b> drops de jefes y cofres de cueva de tier alto. Comando de prueba (OP): <code>/arcofuego</code></p></div>
+<div class="recipe"><div class="craft"><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Vara de blaze">🔥<small>Vara de blaze</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Arco">🏹<small>Arco</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Bloque de magma">🌋<small>Bloque de magma</small></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div title="Bloque de magma">🌋<small>Bloque de magma</small></div></div><div class="arrow">➡️</div><div class="result" title="Arco de Fuego">🏹<small>Arco de Fuego</small></div></div><p><b>También:</b> drops de jefes y cofres de cueva de tier alto.</p></div>
 
-<div class="card"><h3>📯 Cuerno de Nocthar</h3><p>Al usarlo invoca a <b>Nocthar, el Devoralunas</b>. Se consigue como recompensa de jefes/eventos. No lo toques cerca de tu casa. 🏚️</p></div>
+<div class="card"><h3>📯 Cuerno de Nocthar</h3><div class="recipe"><div class="craft"><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Cuerno de cabra">📯<small>Cuerno de cabra</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div></div><div class="arrow">➡️</div><div class="result" title="Cuerno de Nocthar">📯<small>Cuerno de Nocthar</small></div></div><p>Al usarlo invoca a <b>Nocthar, el Devoralunas</b>. Se consigue como recompensa de jefes/eventos. No lo toques cerca de tu casa. 🏚️</p></div>
 <div class="card"><h3>🌙 Núcleo Lunar</h3><p>Lo suelta Nocthar al morir, sale en el cofre Eclipse y en la ruleta (0,5%). Material legendario del servidor.</p></div>
-<div class="card"><h3>🟪 Bloque del Eclipse</h3><p>Nocthar suelta 3 al morir. Bloque decorativo oscuro con nombre propio, se coloca como bloque normal.</p></div>
-<div class="card"><h3>📖 Libro de Leyenda</h3><p>Clic derecho: rango <b>Leyenda 24 horas</b> (se suma si ya lo eras). Sale en cofres (0,5% cobre · 1,5% plata · 4% oro · 10% eclipse) y en la ruleta (0,8%).</p></div>
+<div class="card"><h3>🟪 Bloque del Eclipse</h3><div class="recipe"><div class="craft"><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div></div><div class="arrow">➡️</div><div class="result" title="Bloque del Eclipse ×3">🟪<small>Bloque del Eclipse ×3</small></div></div><p>Nocthar también suelta 3 al morir. Bloque decorativo oscuro con nombre propio, se coloca como bloque normal.</p></div>
+<div class="card"><h3>🗝️ Llaves de cofre</h3><p>También las suelta siempre el guardián de cada cofre al morir.</p><h4>Llave de Cobre</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Cobre">🗝️<small>Llave de Cobre</small></div></div><h4>Llave de Plata</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Plata">🗝️<small>Llave de Plata</small></div></div><h4>Llave de Oro</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Oro">🗝️<small>Llave de Oro</small></div></div><h4>Llave de Eclipse</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Eclipse">🗝️<small>Llave de Eclipse</small></div></div></div><div class="card"><h3>📖 Libro de Leyenda</h3><span class="tag">No se craftea</span><p>Clic derecho: rango <b>Leyenda 24 horas</b> (se suma si ya lo eras). Sale en cofres (0,5% cobre · 1,5% plata · 4% oro · 10% eclipse) y en la ruleta (0,8%).</p></div>
 </section>
 
 <section data-t="🐲 Jefes">
@@ -86,7 +92,7 @@ Acepta el resource pack al entrar para ver los modelos 3D. Si está dormido, se 
 <ul><li>🧊 Lanza <b>bloques de hielo</b> que dañan y congelan.</li>
 <li>❄️ Te encierra en una <b>prisión de hielo</b> que se derrite a los 8 segundos.</li>
 <li>🏹 <b>Solo muere con el Arco de Fuego.</b> Todo lo demás rebota.</li></ul>
-<p>Probarlo (OP): <code>/shenron</code></p></div>
+</div>
 </section>
 
 <section data-t="👹 Mobs">
@@ -141,24 +147,29 @@ Acepta el resource pack al entrar para ver los modelos 3D. Si está dormido, se 
 <tr><td><code>/ruleta</code></td><td>Ruleta diaria</td></tr>
 <tr><td><code>/spawn</code> <code>/sethome</code> <code>/home</code> <code>/tpa</code></td><td>Viajes y casas</td></tr>
 <tr><td><code>/kit inicio</code></td><td>Kit de inicio</td></tr></table>
-<h3>Comandos OP / prueba</h3><table>
+</div>
+</section>
+<section data-t="🔐 OP" id="opSec"><div class="card"><h3>Comandos OP / prueba</h3><table>
 <tr><td><code>/tnteclipse</code></td><td>Dar TNT del Eclipse</td></tr>
 <tr><td><code>/arcofuego</code></td><td>Dar Arco de Fuego</td></tr>
 <tr><td><code>/shenron</code></td><td>Invocar a Shenron</td></tr>
 <tr><td><code>/cofre cueva cobre|plata|oro|eclipse</code></td><td>Crear cofre sellado</td></tr>
 <tr><td><code>/librorango</code></td><td>Dar Libro de Leyenda</td></tr>
-<tr><td><code>/mm mobs spawn Nocthar 1</code></td><td>Invocar jefe por ID</td></tr></table></div>
-</section>
+<tr><td><code>/mm mobs spawn Nocthar 1</code></td><td>Invocar jefe por ID</td></tr></table></div></section>
 </main>
 <footer>ZhyraBoss Wiki · zhyraboss.falixsrv.me · Hecha para la comunidad de SoyHckrcitoo 🌙</footer>
 <script>
 const secs=[...document.querySelectorAll('section')],nav=document.getElementById('tabs');
-secs.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;
+let opUnlocked=false;const opSec=document.getElementById('opSec');
+function unlockOP(){if(opUnlocked)return;opUnlocked=true;const b=[...nav.children].find(x=>x.textContent.includes('OP'));if(b)b.style.display='';b&&b.click()}
+secs.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;if(s.id==='opSec')b.style.display='none';
 b.onclick=()=>{secs.forEach(x=>x.classList.remove('on'));[...nav.children].forEach(x=>x.classList.remove('on'));s.classList.add('on');b.classList.add('on')};
 nav.appendChild(b);if(!i)b.click()});
 document.getElementById('q').addEventListener('input',e=>{
 const q=e.target.value.toLowerCase().trim();
+if(q.includes('8304')){unlockOP();return}
 if(!q){nav.children[0].click();return}
-secs.forEach(s=>s.classList.toggle('on',s.textContent.toLowerCase().includes(q)));
+secs.forEach(s=>s.classList.toggle('on',(opUnlocked||s.id!=='opSec')&&s.textContent.toLowerCase().includes(q)));
 [...nav.children].forEach(b=>b.classList.remove('on'))});
+let buf='';document.addEventListener('keydown',e=>{if(e.key.length===1){buf=(buf+e.key).slice(-4);if(buf==='8304')unlockOP()}});
 </script></body></html>
