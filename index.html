@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ZhyraBoss Wiki — Crafteos, jefes y mobs</title>
+<title>ZhyraBoss Wiki — Eventos, 28 crafteos, jefes y mobs</title>
+<meta name="description" content="Wiki de ZhyraBoss: eventos cada 30 minutos, 28 crafteos en mesa, 8 armas, armaduras Eclipse y Aurora, escudo, bloques e items. IP zhyraboss.go.tryaltare.ai">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:#0b0714;color:#eee}
 header{background:linear-gradient(120deg,#2a0a4a,#0e3a3a);padding:28px 20px;text-align:center}
@@ -10,36 +11,51 @@ nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px;back
 nav button{background:#241243;color:#eee;border:1px solid #5b2ea6;border-radius:20px;padding:8px 16px;cursor:pointer;font-size:1em}
 nav button.on{background:linear-gradient(90deg,#7b2ff7,#00c9a7);font-weight:700}
 #q{width:min(560px,90%);padding:12px;border-radius:24px;border:1px solid #5b2ea6;background:#1a0f30;color:#fff;font-size:1em}
-main{max-width:1050px;margin:auto;padding:20px}
-section{display:none}section.on{display:block}
+main{max-width:1050px;margin:auto;padding:20px}section{display:none}section.on{display:block}
 .card{background:#1a0f30;border:1px solid #3d1f73;border-radius:14px;padding:18px;margin:14px 0}
 .card h3{margin-top:0;color:#c9a7ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #3d1f73;padding:7px;text-align:left}
-.craft{display:grid;grid-template-columns:repeat(3,64px);gap:5px;margin:10px 0}
-.craft div{background:#0b0714;border:1px solid #5b2ea6;border-radius:8px;height:64px;display:flex;align-items:center;justify-content:center;font-size:1.7em;text-align:center}
-.craft small{display:block;font-size:.32em;color:#bbb}
-.recipe{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}
-.recipe .arrow{font-size:2em;color:#2ee6c8}
-.result{background:#241243;border:2px solid #2ee6c8;border-radius:10px;width:76px;height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2em;text-align:center}
-.result small{font-size:.3em;color:#c9f5ec}
-.craft div{flex-direction:column;cursor:help}
-.craft div:hover{border-color:#2ee6c8;background:#241243}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #3d1f73;padding:7px;text-align:left;vertical-align:top}
 code{background:#000;border-radius:6px;padding:2px 7px;color:#2ee6c8}
 .tag{display:inline-block;background:#7b2ff7;border-radius:12px;padding:2px 10px;font-size:.85em;margin-right:6px}
+.tag.aurora{background:#0e7a6a}.tag.nuevo{background:#b8860b;color:#fff}
 footer{text-align:center;opacity:.7;padding:24px}
-.recipe{position:relative;width:fit-content;max-width:100%;padding:38px 24px 20px;background:#c6c6c6;border:3px solid;border-color:#fff #555 #555 #fff;border-radius:4px;box-shadow:inset 0 0 0 2px #c6c6c6,inset 3px 3px 0 #e8e8e8,inset -3px -3px 0 #8b8b8b,0 6px 18px #0009}.recipe:before{content:'Mesa de crafteo';position:absolute;top:9px;left:16px;font-family:ui-monospace,monospace;font-weight:700;font-size:1rem;color:#3f3f3f;text-shadow:1px 1px 0 #fff8}.craft{grid-template-columns:repeat(3,56px);gap:0;margin:0;padding:2px;background:#8b8b8b;box-shadow:inset 2px 2px 0 #373737,inset -2px -2px 0 #fff}.craft div{height:56px;background:#8b8b8b;border:2px solid;border-color:#373737 #fff #fff #373737;border-radius:0;font-size:0}.craft div:hover{background:#9d9d9d;border-color:#373737 #fff #fff #373737;box-shadow:inset 0 0 0 56px #ffffff40}.mc{width:46px;height:46px;image-rendering:pixelated;pointer-events:none}.recipe .arrow{width:50px;height:36px;font-size:0;color:transparent;background:url('https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.4/assets/minecraft/textures/gui/container/crafting_table.png') no-repeat -180px -70px/512px 512px;image-rendering:pixelated}.result{width:68px;height:68px;background:#8b8b8b;border:2px solid;border-color:#373737 #fff #fff #373737;border-radius:0;position:relative;cursor:help}.result:hover{box-shadow:inset 0 0 0 68px #ffffff40}.result .mc{width:56px;height:56px}.result .count{position:absolute;right:3px;bottom:1px;font-family:ui-monospace,monospace;font-weight:700;color:#fff;text-shadow:2px 2px 0 #3f3f3f}.glow{filter:drop-shadow(0 0 7px #b26bff) saturate(1.5)}.fire{filter:drop-shadow(0 0 7px #ff7a00) saturate(1.6)}.copper{filter:sepia(.8) hue-rotate(-25deg) saturate(2)}.silver{filter:grayscale(1) brightness(1.5)}.gold{filter:sepia(1) hue-rotate(5deg) saturate(3) brightness(1.1)}.soon{filter:grayscale(1);opacity:.45}.legend{color:#c9f5ec;font-size:.92em;margin:8px 0 2px}.objicon{display:flex;align-items:center;justify-content:center;width:72px;height:72px;background:#8b8b8b;border:3px solid;border-color:#373737 #fff #fff #373737;margin-bottom:10px}.objicon .mc{width:58px;height:58px}.bosshero{border:2px solid #b26bff;background:linear-gradient(120deg,#2a0a4a,#150b26)}@media(max-width:600px){.craft{grid-template-columns:repeat(3,46px)}.craft div{height:46px}.mc{width:38px;height:38px}.recipe{padding:36px 14px 16px;gap:8px}.recipe .arrow{width:34px;background-position:-183px -72px}.result{width:58px;height:58px}.result .mc{width:48px;height:48px}} </style></head><body>
+/* GUI mesa de crafteo con texturas reales de Minecraft */
+.recipe{position:relative;width:fit-content;max-width:100%;padding:40px 22px 18px;background:#c6c6c6;border:3px solid;border-color:#fff #555 #555 #fff;border-radius:4px;box-shadow:inset 0 0 0 2px #c6c6c6,0 4px 14px #0009;color:#3f3f3f;margin:12px 0}
+.recipe:before{content:"Mesa de crafteo";position:absolute;top:10px;left:16px;font-weight:700;color:#3f3f3f;font-family:monospace}
+.recipe .mesa{position:absolute;top:6px;right:12px;width:26px;height:26px;image-rendering:pixelated}
+.craftwrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.craft{display:grid;grid-template-columns:repeat(3,56px);gap:3px;background:#c6c6c6}
+.craft div,.result{background:#8b8b8b;border:2px solid;border-color:#373737 #fff #fff #373737;width:56px;height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:help;overflow:hidden}
+.craft div:hover{border-color:#2ee6c8}
+.craft small,.result small{display:block;font-size:8.5px;line-height:1.05;color:#222;text-align:center;padding:0 1px}
+.arrow{font-size:2.2em;color:#555;font-weight:900}
+.result{width:64px;height:64px}
+.mc{width:34px;height:34px;image-rendering:pixelated;flex:none}
+.result .mc{width:40px;height:40px}
+.glow{filter:drop-shadow(0 0 5px #b06bff) saturate(1.4)}
+.aurora{filter:sepia(.55) hue-rotate(95deg) saturate(2.2) brightness(1.18) drop-shadow(0 0 5px #2ee6c8)}
+.ing{font-size:.92em;opacity:.92}.num{color:#2ee6c8;font-weight:800}
 </style></head><body><header><h1>🐉 Zhyra<span>Boss</span> Wiki</h1>
-<p class="sub">Crafteos, jefes, 300 mobs, cofres, ruleta y rangos — todo en un sitio</p>
+<p class="sub">🌙 Actualización nocturna: eventos cada 30 min · 28 crafteos · 8 armas · armaduras Eclipse y Aurora</p>
 <div class="ip" onclick="navigator.clipboard&&navigator.clipboard.writeText('zhyraboss.go.tryaltare.ai');this.textContent='✅ ¡IP copiada!'">zhyraboss.go.tryaltare.ai 📋</div>
-<p>Servidor <b>cracked sin whitelist</b>: entra con premium o sin premium, sin whitelist. Primera vez: <code>/register &lt;contraseña&gt; &lt;contraseña&gt;</code> · Después: <code>/login &lt;contraseña&gt;</code><br>
-Versión: <b>Paper 26.3</b> · Entra con <b>Minecraft 1.21.11-26.4.1</b>. Acepta el resource pack al entrar para ver los modelos 3D. Conéctate con la IP <b>zhyraboss.go.tryaltare.ai</b>.</p>
-<input id="q" placeholder="🔎 Buscar: TNT, Shenron, llave, ruleta…"></header>
+<p>Servidor <b>cracked sin whitelist</b>: entra con premium o sin premium. Primera vez: <code>/register &lt;contraseña&gt; &lt;contraseña&gt;</code> · Después: <code>/login &lt;contraseña&gt;</code></p>
+<p>Versión: <b>Paper 26.3</b> · Entra con <b>Minecraft 1.21.11-26.4.1</b>. Acepta el resource pack al entrar para ver los modelos 3D. Conéctate con la IP <b>zhyraboss.go.tryaltare.ai</b>.</p>
+<input id="q" placeholder="🔎 Buscar: meteoros, Eclipse, Aurora, escudo, llave…"></header>
 <nav id="tabs"></nav>
 <main id="main">
 
 <section data-t="🏠 Inicio">
+<div class="card"><h3>🌙 Lo nuevo nocturno</h3>
+<p><span class="tag nuevo">NUEVO</span> Cada <b>30 minutos</b> rota un <b>evento nocturno</b>: el <b>boss único Zhyra</b>, un <b>tesoro</b> o una <b>lluvia de meteoros</b>. Consulta el siguiente con <code>/zhyraevento</code>.</p>
+<p><span class="tag nuevo">NUEVO</span> <b>28 crafteos en mesa</b> con <code>/crafteos</code>: <b>8 armas</b>, armaduras completas del <b>Eclipse</b> y de la <b>Aurora</b>, <b>escudo</b>, bloques e items nuevos. Todas las recetas de esta wiki se muestran en la GUI de la mesa con texturas reales.</p>
+<div class="grid">
+<div class="card">🐲<h3>Boss único: Zhyra</h3>Evento nocturno en su arena. Solo muere con la TNT del Eclipse.</div>
+<div class="card">💎<h3>Tesoro nocturno</h3>Evento de tesoro: corre a por el botín antes que los demás.</div>
+<div class="card">☄️<h3>Meteoros</h3>Lluvia de meteoros con botín donde caen. Mira al cielo.</div>
+<div class="card">🧨<h3>28 crafteos</h3>Armas, armaduras Eclipse/Aurora, escudo, bloques e items en mesa.</div>
+</div></div>
 <div class="card"><h3>Bienvenido a ZhyraBoss 🌙</h3>
-<p>Survival difícil con <b>300 mobs personalizados</b> con modelo 3D, aura y animaciones, jefes que solo mueren de una forma concreta, cofres sellados en cuevas, ruleta diaria y rangos.</p>
+<p>Survival difícil con <b>300 mobs personalizados</b> con modelo 3D, aura y animaciones, jefes que solo mueren con su arma especial, cofres de cueva con guardián y llave, ruleta diaria y rangos.</p>
 <div class="grid">
 <div class="card">🧨<h3>TNT del Eclipse</h3>Lo único que mata a Zhyra. Mira la pestaña Crafteos.</div>
 <div class="card">🐉<h3>Shenron</h3>Sustituye al dragón del End. Solo muere con el Arco de Fuego.</div>
@@ -47,129 +63,181 @@ Versión: <b>Paper 26.3</b> · Entra con <b>Minecraft 1.21.11-26.4.1</b>. Acepta
 <div class="card">🗝️<h3>Cofres de cueva</h3>Mata al guardián, consigue su llave y abre el tesoro.</div>
 </div></div>
 <div class="card"><h3>⚙️ Eventos automáticos</h3><ul>
+<li><b>Evento nocturno cada 30 minutos</b>: boss único Zhyra, tesoro o meteoros. Estado con <code>/zhyraevento</code>.</li>
 <li>Kit de inicio automático al entrar por primera vez.</li>
 <li>Mensajes de ayuda cada 10 minutos.</li>
-<li>Evento élite/miniboss cada 90 minutos si hay jugadores.</li>
 <li>Evento Nocthar cada 6 horas con 2+ jugadores, con aviso previo.</li>
-<li>Reinicio diario a las 05:00 si el servidor está encendido. Sin jugadores se duerme (hosting gratis).</li></ul>
-<p>🎙️ <b>Voicechat de proximidad opcional</b>: con el mod Simple Voice Chat hablas con quien tengas cerca; sin mod entras igual en vanilla, pero sin voz.</p></div>
+<li>Reinicio diario a las 05:00 si el servidor está encendido. Sin jugadores se duerme (hosting gratuito).</li></ul>
+<p>🎙️ <b>Voicechat de proximidad</b>: con el mod Simple Voice Chat hablas con quien tengas cerca.</p></div>
 </section>
 
 <section data-t="🧨 Crafteos">
-<div class="card"><h3>🧨 TNT del Eclipse</h3><span class="tag">Crafteo caro</span><span class="tag">Mata a Zhyra</span>
-<div class="recipe"><div class="craft">
-<div title="Obsidiana">⬛<small>Obsidiana</small></div><div>🔊<small>Fragmento de eco</small></div><div>⬛<small>Obsidiana</small></div>
-<div>💥<small>Pólvora</small></div><div>🧨<small>TNT</small></div><div>💥<small>Pólvora</small></div>
-<div title="Obsidiana">⬛<small>Obsidiana</small></div><div title="Resto de netherita">🖤<small>Resto de netherita</small></div><div title="Obsidiana">⬛<small>Obsidiana</small></div></div><div class="arrow">➡️</div><div class="result" title="TNT del Eclipse">🧨<small>TNT del Eclipse</small></div></div>
-<p><b>Otras formas de conseguirla:</b> Nocthar suelta 4 al morir · cofres de cueva (10% cobre, 50% plata, 1 segura en oro, 3 en eclipse) · ruleta diaria (3% una, 0,5% tres).</p>
-<p><b>Cómo usarla:</b> colócala como una TNT normal y enciéndela con mechero, redstone o flecha de fuego. Zhyra la aspira, se la traga y le explota dentro. Fuera de su alcance explota como TNT normal y a Zhyra no le hace nada.</p></div>
-
-<div class="card"><h3>🏹 Arco de Fuego</h3><span class="tag">Único que mata a Shenron</span>
-<p>Arco custom de fuego: sus flechas son lo único que hiere a Shenron. Espadas, arcos normales y pociones no le hacen nada.</p>
-<div class="recipe"><div class="craft"><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Vara de blaze">🔥<small>Vara de blaze</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Arco">🏹<small>Arco</small></div><div title="Cuerda">🧵<small>Cuerda</small></div><div title="Bloque de magma">🌋<small>Bloque de magma</small></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div title="Bloque de magma">🌋<small>Bloque de magma</small></div></div><div class="arrow">➡️</div><div class="result" title="Arco de Fuego">🏹<small>Arco de Fuego</small></div></div><p><b>También:</b> drops de jefes y cofres de cueva de tier alto.</p></div>
-
-<div class="card"><h3>📯 Cuerno de Nocthar</h3><div class="recipe"><div class="craft"><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Cuerno de cabra">📯<small>Cuerno de cabra</small></div><div title="Fragmento de eco">🔊<small>Fragmento de eco</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div></div><div class="arrow">➡️</div><div class="result" title="Cuerno de Nocthar">📯<small>Cuerno de Nocthar</small></div></div><p>Al usarlo invoca a <b>Nocthar, el Devoralunas</b>. Se consigue como recompensa de jefes/eventos. No lo toques cerca de tu casa. 🏚️</p></div>
-<div class="card"><h3>🌙 Núcleo Lunar</h3><p>Lo suelta Nocthar al morir, sale en el cofre Eclipse y en la ruleta (0,5%). Material legendario del servidor.</p></div>
-<div class="card"><h3>🟪 Bloque del Eclipse</h3><div class="recipe"><div class="craft"><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div><div title="Obsidiana llorona">🟪<small>Obsidiana llorona</small></div></div><div class="arrow">➡️</div><div class="result" title="Bloque del Eclipse ×3">🟪<small>Bloque del Eclipse ×3</small></div></div><p>Nocthar también suelta 3 al morir. Bloque decorativo oscuro con nombre propio, se coloca como bloque normal.</p></div>
-<div class="card"><h3>🗝️ Llaves de cofre</h3><p>También las suelta siempre el guardián de cada cofre al morir.</p><h4>Llave de Cobre</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div><div title="Lingote de cobre">🟠<small>Lingote de cobre</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Cobre">🗝️<small>Llave de Cobre</small></div></div><h4>Llave de Plata</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div><div title="Lingote de hierro">⚪<small>Lingote de hierro</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Plata">🗝️<small>Llave de Plata</small></div></div><h4>Llave de Oro</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div><div title="Lingote de oro">🟡<small>Lingote de oro</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Oro">🗝️<small>Llave de Oro</small></div></div><h4>Llave de Eclipse</h4><div class="recipe"><div class="craft"><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div title="Fragmento de amatista">💜<small>Fragmento de amatista</small></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div><div title="Lingote de netherita">🖤<small>Lingote de netherita</small></div><div></div></div><div class="arrow">➡️</div><div class="result" title="Llave de Eclipse">🗝️<small>Llave de Eclipse</small></div></div></div><div class="card"><h3>📖 Libro de Leyenda</h3><span class="tag">No se craftea</span><p>Clic derecho: rango <b>Leyenda 24 horas</b> (se suma si ya lo eras). Sale en cofres (0,5% cobre · 1,5% plata · 4% oro · 10% eclipse) y en la ruleta (0,8%).</p></div>
+<div class="card"><h3>🧨 Los 28 crafteos en mesa</h3>
+<p>En el juego, abre la guía con <code>/crafteos</code> y fabrica todo en una <b>mesa de crafteo</b> normal siguiendo la posición exacta de cada receta. Pasa el ratón por cada casilla para ver el ingrediente. Las texturas son las reales de Minecraft.</p>
+<p><span class="tag">8 armas</span><span class="tag">Armadura Eclipse ×4</span><span class="tag aurora">Armadura Aurora ×4</span><span class="tag">Escudo</span><span class="tag">Bloques e items</span></p></div>
+<div id="recipes"></div>
 </section>
 
-<section data-t="🎒 Objetos"><div class="card"><h3>🎒 Objetos personalizados</h3><p>Catálogo vivo de ZhyraBoss: cada <b>arma, armadura, bloque u objeto personalizado</b> que se añada al servidor se publicará aquí con su textura, su crafteo en la mesa 3×3 y cómo conseguirlo. Entra en <code>zhyraboss.go.tryaltare.ai</code> para usarlos.</p></div><h3>⚔️ Armas personalizadas</h3><div class="grid"><div class="card"><div class="objicon" data-tex="item/bow.png" data-cls="fire" data-name="Arco de Fuego"></div><h3>Arco de Fuego</h3><p>Lo único que mata a Shenron. Crafteo en la pestaña Crafteos.</p></div><div class="card"><div class="objicon" data-tex="block/tnt_side.png" data-cls="glow" data-name="TNT del Eclipse"></div><h3>TNT del Eclipse</h3><p>Explosivo personalizado: lo único que mata a Zhyra, el boss único.</p></div></div><h3>🛡️ Armaduras personalizadas</h3><div class="grid"><div class="card"><div class="objicon" data-tex="item/netherite_chestplate.png" data-cls="soon" data-name="Armadura personalizada (próximamente)"></div><h3>Próximamente</h3><p>Todavía no hay ninguna armadura personalizada publicada en el servidor. Cuando se añada la primera, aparecerá aquí con su crafteo completo pieza a pieza.</p></div></div><h3>🧱 Bloques personalizados</h3><div class="grid"><div class="card"><div class="objicon" data-tex="block/crying_obsidian.png" data-cls="glow" data-name="Bloque del Eclipse"></div><h3>Bloque del Eclipse</h3><p>Bloque decorativo con luz (nivel 8) y partículas. Se craftea ×3.</p></div></div><h3>✨ Objetos personalizados</h3><div class="grid"><div class="card"><div class="objicon" data-tex="item/goat_horn.png" data-cls="glow" data-name="Cuerno de Nocthar"></div><h3>Cuerno de Nocthar</h3><p>Se usa de noche para invocar a Nocthar.</p></div><div class="card"><div class="objicon" data-tex="item/nether_star.png" data-cls="glow" data-name="Núcleo Lunar"></div><h3>Núcleo Lunar</h3><p>Botín de Nocthar; ingrediente de la Llave del Eclipse.</p></div><div class="card"><div class="objicon" data-tex="item/trial_key.png" data-cls="gold" data-name="Llaves de cofre"></div><h3>Llaves de cofre</h3><p>De cobre, plata, oro y del Eclipse: abren los cofres de su nivel.</p></div><div class="card"><div class="objicon" data-tex="item/enchanted_book.png" data-cls="glow" data-name="Libro de Leyenda"></div><h3>Libro de Leyenda</h3><p>Premio legendario de la ruleta diaria.</p></div></div></section><section data-t="🎉 Eventos"><div class="card"><h3>🎉 Eventos de ZhyraBoss</h3><p>Eventos automáticos del servidor <code>zhyraboss.go.tryaltare.ai</code>. Los horarios cuentan desde que el servidor está encendido y con jugadores dentro.</p><table><tr><th>Evento</th><th>Cuándo</th><th>Qué pasa</th></tr><tr><td>⚔️ Élite / miniboss</td><td>Cada 90 minutos</td><td>Aparece un enemigo élite o miniboss si hay jugadores conectados.</td></tr><tr><td>🌙 Evento Nocthar</td><td>Cada 6 horas</td><td>Con 2 o más jugadores y aviso previo; Nocthar solo muere con el Cuerno de Nocthar.</td></tr><tr><td>🎰 Ruleta diaria</td><td>Cada 24 horas</td><td><code>/ruleta</code> con racha y premios legendarios como el Libro de Leyenda.</td></tr><tr><td>🗝️ Cofres de cueva</td><td>Reactivación a los 7 días</td><td>Mata al guardián, consigue su llave y abre el tesoro de su nivel.</td></tr><tr><td>🎒 Kit de inicio</td><td>Primera entrada</td><td>Kit automático al entrar por primera vez.</td></tr><tr><td>💬 Ayuda automática</td><td>Cada 10 minutos</td><td>Mensajes de ayuda en el chat.</td></tr><tr><td>🔄 Reinicio diario</td><td>05:00</td><td>Reinicio si el servidor está encendido; sin jugadores se duerme (hosting gratuito).</td></tr></table></div><div class="card bosshero"><h3>🐲 El boss único: Zhyra</h3><p><b>Zhyra</b> es el boss único y principal de ZhyraBoss: sale de noche en su arena con barra de jefe, fases y esbirros, y <b>solo muere con la TNT del Eclipse</b>. Shenron (End) y Nocthar (evento) son jefes especiales con su propia debilidad; míralos en la pestaña Jefes.</p></div></section><section data-t="🐲 Jefes">
-<div class="card"><h3>🌙 Nocthar, el Devoralunas — 900 ❤️</h3>
-<p>Bestia-caballero lunar con alas, rayos, daño en área, lentitud, ceguera e invoca Esbirros Lunares. Barra de jefe morada con niebla.</p>
-<p><b>Drops:</b> 1 Núcleo Lunar · 3 Bloques del Eclipse · 8 diamantes · 4 TNT del Eclipse.</p>
-<p>Invocarlo: Cuerno de Nocthar o evento automático cada 6h con 2+ jugadores.</p></div>
+<section data-t="🎒 Objetos">
+<div class="card"><h3>⚔️ Las 8 armas</h3><table>
+<tr><th>Arma</th><th>Cómo se consigue</th><th>Para qué</th></tr>
+<tr><td>🏹 Arco de Fuego</td><td>Mesa: arco + vara de blaze + magma + hilo</td><td>Lo único que mata a Shenron</td></tr>
+<tr><td>🌑 Espada del Eclipse</td><td>Mesa: espada de netherita + obsidiana llorona + eco</td><td>Daño nocturno máximo</td></tr>
+<tr><td>🌅 Espada de la Aurora</td><td>Mesa: espada de diamante + amatista + glowstone</td><td>Filosa y luminosa</td></tr>
+<tr><td>🌑 Hacha del Eclipse</td><td>Mesa: hacha de netherita + obsidiana llorona + eco</td><td>Golpes pesados</td></tr>
+<tr><td>🌅 Hacha de la Aurora</td><td>Mesa: hacha de diamante + amatista + glowstone</td><td>Golpes pesados de aurora</td></tr>
+<tr><td>🌑 Ballesta del Eclipse</td><td>Mesa: ballesta + obsidiana llorona + eco</td><td>Distancia nocturna</td></tr>
+<tr><td>🌅 Tridente de la Aurora</td><td>Mesa: tridente + corazón del mar + prismarino</td><td>Dominio del agua</td></tr>
+<tr><td>🌑 Maza del Eclipse</td><td>Mesa: maza + núcleo pesado + vara de brisa + eco</td><td>Caída mortal</td></tr></table></div>
+<div class="card"><h3>🛡️ Armaduras y escudo</h3><table>
+<tr><th>Pieza</th><th>Set Eclipse 🌑</th><th>Set Aurora 🌅</th></tr>
+<tr><td>Casco</td><td>Casco del Eclipse (base netherita)</td><td>Casco de la Aurora (base diamante)</td></tr>
+<tr><td>Pechera</td><td>Pechera del Eclipse</td><td>Pechera de la Aurora</td></tr>
+<tr><td>Pantalones</td><td>Pantalones del Eclipse</td><td>Pantalones de la Aurora</td></tr>
+<tr><td>Botas</td><td>Botas del Eclipse</td><td>Botas de la Aurora</td></tr>
+<tr><td>Escudo</td><td colspan="2">🛡️ Escudo del Eclipse: escudo + obsidiana llorona + amatista + netherita</td></tr></table>
+<p>Recetas completas en la pestaña Crafteos o con <code>/crafteos</code> en el juego.</p></div>
+<div class="card"><h3>🧱 Bloques e items</h3><table>
+<tr><th>Objeto</th><th>Uso</th></tr>
+<tr><td>🧨 TNT del Eclipse</td><td>Lo único que mata a Zhyra. Crafteo caro.</td></tr>
+<tr><td>⬛ Bloque del Eclipse ×3</td><td>Bloque decorativo oscuro con estrella del Nether.</td></tr>
+<tr><td>🌅 Bloque de la Aurora ×3</td><td>Bloque luminoso de amatista y glowstone.</td></tr>
+<tr><td>🏮 Farol del Eclipse</td><td>Luz fría para bases nocturnas.</td></tr>
+<tr><td>🌑 Lingote del Eclipse</td><td>Material nocturno de netherita, eco y obsidiana llorona.</td></tr>
+<tr><td>🌅 Lingote de la Aurora</td><td>Material luminoso de oro, amatista y glowstone.</td></tr>
+<tr><td>📯 Cuerno de Nocthar</td><td>Invoca a Nocthar de noche. Solo muere con este cuerno.</td></tr>
+<tr><td>🗝️ Llaves de cueva</td><td>Cobre, Plata, Oro y Eclipse: abren los cofres de su nivel.</td></tr>
+<tr><td>🌙 Núcleo Lunar</td><td>Botín de Zhyra: su esencia.</td></tr>
+<tr><td>📖 Libro de Leyenda</td><td>Premio legendario de la ruleta.</td></tr></table></div>
+</section>
 
-<div class="card"><h3>🐍 Zhyra, la Sierpe del Eclipse — 4 fases</h3>
-<table><tr><th>Fase</th><th>Vida</th><th>TNT tragadas</th></tr>
-<tr><td>1</td><td>700</td><td>2</td></tr><tr><td>2</td><td>1100</td><td>3</td></tr>
-<tr><td>3</td><td>1600</td><td>4</td></tr><tr><td>4</td><td>2400</td><td>6</td></tr></table>
-<p><b>Total: 15 TNT del Eclipse tragadas.</b> Es inmune a todo lo demás. Traga cosas con succión y crece en cada fase, tipo Wither Storm.</p>
-<p><b>Cachos:</b> cada TNT que le explota dentro le arranca un cacho de bloques con tesoro: 25% bloque de diamante y si no, material menor. Al cambiar de fase deja 4 cachos y al morir restos grandes con <b>1 bloque de netherita garantizado</b> en la cabeza. Pelea perfecta ≈ 13 bloques de diamante.</p></div>
-
-<div class="card"><h3>🐉 Shenron, el Dragón Eterno — 1000 ❤️</h3>
-<p>Sustituye al <b>dragón del End</b>: cuando aparece el dragón normal, sale Shenron. Vida de Warden ×2 y súper difícil.</p>
-<ul><li>🧊 Lanza <b>bloques de hielo</b> que dañan y congelan.</li>
-<li>❄️ Te encierra en una <b>prisión de hielo</b> que se derrite a los 8 segundos.</li>
-<li>🏹 <b>Solo muere con el Arco de Fuego.</b> Todo lo demás rebota.</li></ul>
+<section data-t="🎉 Eventos">
+<div class="card"><h3>🌙 Evento nocturno cada 30 minutos</h3>
+<p>En <b>zhyraboss.go.tryaltare.ai</b> cada <b>30 minutos</b> arranca un evento nocturno y rota entre tres tipos. Consulta cuál toca y cuánto falta con <code>/zhyraevento</code>.</p>
+<div class="grid">
+<div class="card">🐲<h3>1 · Boss único: Zhyra</h3><p>Zhyra, el boss único y principal, aparece de noche en su arena con barra de jefe y fases. Solo muere con la <b>TNT del Eclipse</b> y suelta el Núcleo Lunar.</p></div>
+<div class="card">💎<h3>2 · Tesoro nocturno</h3><p>Aparece un tesoro para quien llegue primero: corre, ábrelo y defiende el botín de los demás jugadores y mobs.</p></div>
+<div class="card">☄️<h3>3 · Lluvia de meteoros</h3><p>Caen meteoros del cielo nocturno. Donde impactan queda botín: llega antes de que se lo lleven.</p></div>
 </div>
+<p><code>/zhyraevento</code> — ver el próximo evento nocturno y el tiempo que falta.</p></div>
+<div class="card"><h3>🎉 Otros eventos automáticos</h3><table>
+<tr><th>Evento</th><th>Cuándo</th><th>Qué pasa</th></tr>
+<tr><td>🌙 Evento nocturno</td><td><b>Cada 30 minutos</b></td><td>Rota: boss único Zhyra, tesoro o meteoros. Estado con <code>/zhyraevento</code>.</td></tr>
+<tr><td>🌙 Evento Nocthar</td><td>Cada 6 horas</td><td>Con 2 o más jugadores y aviso previo; Nocthar solo muere con el Cuerno de Nocthar.</td></tr>
+<tr><td>🎰 Ruleta diaria</td><td>Cada 24 horas</td><td><code>/ruleta</code> con racha y premios legendarios como el Libro de Leyenda.</td></tr>
+<tr><td>🗝️ Cofres de cueva</td><td>Reactivación a los 7 días</td><td>Mata al guardián, consigue su llave y abre el tesoro de su nivel.</td></tr>
+<tr><td>🎒 Kit de inicio</td><td>Primera entrada</td><td>Kit automático al entrar por primera vez.</td></tr>
+<tr><td>💬 Ayuda automática</td><td>Cada 10 minutos</td><td>Mensajes de ayuda en el chat.</td></tr>
+<tr><td>🔄 Reinicio diario</td><td>05:00</td><td>Reinicio si el servidor está encendido; sin jugadores se duerme (hosting gratuito).</td></tr></table></div>
+</section>
+
+<section data-t="🐲 Jefes">
+<div class="card"><h3>🐲 Jefes: cada uno solo muere con su arma</h3><table>
+<tr><th>Jefe</th><th>Dónde / cuándo</th><th>Solo muere con</th></tr>
+<tr><td>🐲 Zhyra (boss único)</td><td>Evento nocturno cada 30 min, en su arena</td><td>🧨 TNT del Eclipse</td></tr>
+<tr><td>🐉 Shenron</td><td>El End (sustituye al dragón)</td><td>🏹 Arco de Fuego</td></tr>
+<tr><td>🌙 Nocthar</td><td>Evento cada 6 horas / cuerno de noche</td><td>📯 Cuerno de Nocthar</td></tr>
+<tr><td>👹 Minibosses y élites</td><td>Por el mundo, con jugadores conectados</td><td>Armas Eclipse/Aurora recomendadas</td></tr></table>
+<p>Prepara tu equipo con <code>/crafteos</code> y revisa el próximo evento con <code>/zhyraevento</code>.</p></div>
 </section>
 
 <section data-t="👹 Mobs">
-<div class="card"><h3>300 mobs personalizados</h3>
-<p>20 temas × 15 mobs: Luna, Eclipse, Vacío, Bosque, Desierto, Océano, Nether, End, Hielo, Tormenta, Ruinas, Pantano, Montaña, Cueva, Setas, Cerezo, Deep Dark, Cielo, Luna de Sangre y Cristal.</p>
-<table><tr><th>Rango</th><th>Cantidad</th><th>Vida aprox.</th></tr>
-<tr><td>Élite</td><td>120</td><td>60–150</td></tr>
-<tr><td>Miniboss</td><td>80</td><td>200–400</td></tr>
-<tr><td>Boss</td><td>60</td><td>500–900</td></tr>
-<tr><td>Megaboss</td><td>40</td><td>1200–2500</td></tr></table>
-<p>Cada uno con modelo 3D único, aura de partículas de su tema y animaciones idle/caminar/atacar/rugir/herido/morir. Los bosses invocan élites de su tema.</p></div>
-<div class="card"><h3>¿Y los mobs normales?</h3>
-<p>En spawn natural <b>68 tipos vanilla salen sustituidos</b> por su versión personalizada con nombre en español y aura: zombi, esqueleto, creeper, vaca, cerdo… con una pequeña probabilidad de salir élite/miniboss/boss/megaboss según el bioma.</p>
-<p>Quedan normales a propósito: aldeanos y trader (comercio), gólems de aldea, y spawns de spawner, estructura, raid o crianza, para no romper granjas ni comercio.</p></div>
+<div class="card"><h3>👹 300 mobs personalizados</h3><p>300 mobs con modelo 3D, aura y animaciones repartidos por el mundo, cuevas y eventos nocturnos. Acepta el resource pack al entrar para verlos bien. De noche y en los eventos de meteoros y tesoro aparecen los más peligrosos: lleva armadura Eclipse o Aurora y escudo.</p></div>
 </section>
 
 <section data-t="🗝️ Cofres">
-<div class="card"><h3>Cofres sellados de cueva</h3>
-<p>Al acercarte a 18 bloques despierta el guardián. Al matarlo suelta <b>siempre su llave</b>; con la llave en mano, clic en el cofre y el loot va a tu inventario. Una llave abre su tier o inferior. El cofre se reactiva a los 7 días.</p>
-<table><tr><th>Tier</th><th>Guardián</th><th>Vida</th><th>Loot destacado</th></tr>
-<tr><td>🥉 Cobre</td><td>Ravager acorazado</td><td>350</td><td>Hierro, oro, amatista · 25% 2 diamantes · 10% TNT Eclipse</td></tr>
-<tr><td>🥈 Plata</td><td>Esqueleto wither gigante</td><td>750</td><td>6 diamantes, esmeraldas · 50% TNT Eclipse · 20% resto netherita</td></tr>
-<tr><td>🥇 Oro</td><td>Piglin brute dorado</td><td>1400</td><td>Bloque de diamante, 12 diamantes, 2 restos, 1 TNT Eclipse · 15% tótem</td></tr>
-<tr><td>🌑 Eclipse</td><td>Warden</td><td>2400</td><td>3 bloques diamante, 4 restos, Núcleo Lunar, 3 TNT Eclipse · 25% bloque netherita · 10% elytra</td></tr></table>
-<p>En todos puede tocar el <b>Libro de Leyenda</b>: 0,5% / 1,5% / 4% / 10%.</p></div>
+<div class="card"><h3>🗝️ Cofres de cueva</h3><p>Cada cofre tiene un guardián y una llave de su nivel: <b>Cobre, Plata, Oro y Eclipse</b>. Mata al guardián, consigue o craftea su llave (ver Crafteos) y abre el tesoro. Se reactivan a los 7 días.</p></div>
 </section>
 
 <section data-t="🎰 Ruleta">
-<div class="card"><h3>🎰 Ruleta diaria — <code>/ruleta</code></h3>
-<p>Un giro cada 24h. Racha: girar entre 24–48h suma día. Bonus: 3+ días 8 botellas XP · 5+ además 2 diamantes · 7+ además Llave de Plata.</p>
-<table><tr><th>Premio</th><th>%</th></tr>
-<tr><td>16 hierro / 8 oro / comida / antorchas+carbón / XP / redstone+lapislázuli</td><td>62</td></tr>
-<tr><td>4 diamantes / 6 esmeraldas / amatista / libro encantado / perlas</td><td>26</td></tr>
-<tr><td>TNT del Eclipse 3% · bloque diamante 2,5% · Llave Plata 2% · Llave Oro 1% · tótem 1%</td><td>9,5</td></tr>
-<tr><td>Libro de Leyenda 0,8% · Núcleo Lunar 0,5% · elytra 0,5% · 3 TNT Eclipse 0,5% · bloque netherita 0,2%</td><td>2,5</td></tr></table></div>
+<div class="card"><h3>🎰 Ruleta diaria</h3><p><code>/ruleta</code> cada 24 horas, con racha de días y premios legendarios como el <b>Libro de Leyenda</b>.</p></div>
 </section>
 
 <section data-t="👑 Rangos">
-<div class="card"><h3>Rangos</h3>
-<table><tr><th>Rango</th><th>Cómo se consigue</th><th>Ventajas</th></tr>
-<tr><td>Jugador</td><td>Al entrar</td><td>2 homes, ruleta diaria</td></tr>
-<tr><td>Cazador</td><td>Ganado jugando</td><td>5 homes</td></tr>
-<tr><td>✦ Leyenda</td><td>Libro de Leyenda, 24h</td><td>10 homes, kit leyenda, mesas portátiles, nick y chat con color, giro extra</td></tr>
-<tr><td>Mod / Admin</td><td>Confianza</td><td>Moderación y gestión</td></tr>
-<tr><td>Dueño</td><td>Solo SoyHckrcitoo</td><td>Todo</td></tr></table>
-<p>Leyenda no da fly en survival ni permisos de admin: es ventaja de jugador, no poder.</p></div>
+<div class="card"><h3>👑 Rangos</h3><p>Rangos de la comunidad con ventajas en el servidor. Pregunta en el chat de <b>zhyraboss.go.tryaltare.ai</b> por el rango actual y cómo subir.</p></div>
 </section>
 
 <section data-t="⌨️ Comandos">
-<div class="card"><h3>Comandos de jugador</h3><table>
-<tr><td><code>/register</code> <code>/login</code></td><td>Cuenta cracked, obligatorio</td></tr>
-<tr><td><code>/ayuda</code></td><td>Abrir la ayuda del servidor</td></tr> <tr><td><code>/crafteos</code></td><td>Ver los crafteos personalizados</td></tr> <tr><td><code>/skin set &lt;nombre&gt;</code></td><td>Ponerte una skin</td></tr> <tr><td><code>/ruleta</code></td><td>Ruleta diaria</td></tr>
-<tr><td><code>/spawn</code> <code>/sethome</code> <code>/home</code> <code>/tpa</code></td><td>Viajes y casas</td></tr>
-<tr><td><code>/kit inicio</code></td><td>Kit de inicio</td></tr></table>
-</div>
+<div class="card"><h3>⌨️ Comandos de jugador</h3><table>
+<tr><th>Comando</th><th>Qué hace</th></tr>
+<tr><td><code>/zhyraevento</code></td><td>🌙 Ver el próximo evento nocturno (30 min): boss único, tesoro o meteoros, y cuánto falta</td></tr>
+<tr><td><code>/crafteos</code></td><td>🧨 Abrir la guía de los 28 crafteos en mesa</td></tr>
+<tr><td><code>/register &lt;contraseña&gt; &lt;contraseña&gt;</code></td><td>Crear tu cuenta la primera vez</td></tr>
+<tr><td><code>/login &lt;contraseña&gt;</code></td><td>Entrar con tu cuenta</td></tr>
+<tr><td><code>/ruleta</code></td><td>Ruleta diaria con racha y premios</td></tr>
+<tr><td><code>/tpa &lt;jugador&gt;</code></td><td>Pedir teletransporte a un jugador</td></tr>
+<tr><td><code>/sethome</code> · <code>/home</code></td><td>Guardar tu casa y volver a ella</td></tr>
+<tr><td><code>/spawn</code></td><td>Volver al spawn</td></tr>
+<tr><td><code>/msg &lt;jugador&gt; &lt;texto&gt;</code></td><td>Mensaje privado</td></tr>
+</table></div>
 </section>
-<section data-t="🔐 OP" id="opSec"><div class="card"><h3>Comandos OP / prueba</h3><table>
-<tr><td><code>/tnteclipse</code></td><td>Dar TNT del Eclipse</td></tr>
-<tr><td><code>/arcofuego</code></td><td>Dar Arco de Fuego</td></tr>
-<tr><td><code>/shenron</code></td><td>Invocar a Shenron</td></tr>
-<tr><td><code>/cofre cueva cobre|plata|oro|eclipse</code></td><td>Crear cofre sellado</td></tr>
-<tr><td><code>/librorango</code></td><td>Dar Libro de Leyenda</td></tr>
-<tr><td><code>/mm mobs spawn Nocthar 1</code></td><td>Invocar jefe por ID</td></tr></table></div></section>
 </main>
 <footer>ZhyraBoss Wiki · zhyraboss.go.tryaltare.ai · Hecha para la comunidad de SoyHckrcitoo 🌙</footer>
 <script>
-const secs=[...document.querySelectorAll('section')],nav=document.getElementById('tabs');
-let opUnlocked=false;const opSec=document.getElementById('opSec');
-function unlockOP(){if(opUnlocked)return;opUnlocked=true;const b=[...nav.children].find(x=>x.textContent.includes('OP'));if(b)b.style.display='';b&&b.click()}
-secs.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;if(s.id==='opSec')b.style.display='none';
-b.onclick=()=>{secs.forEach(x=>x.classList.remove('on'));[...nav.children].forEach(x=>x.classList.remove('on'));s.classList.add('on');b.classList.add('on')};
-nav.appendChild(b);if(!i)b.click()});
-document.getElementById('q').addEventListener('input',e=>{
-const q=e.target.value.toLowerCase().trim();
-if(q.includes('8304')){unlockOP();return}
-if(!q){nav.children[0].click();return}
-secs.forEach(s=>s.classList.toggle('on',(opUnlocked||s.id!=='opSec')&&s.textContent.toLowerCase().includes(q)));
-[...nav.children].forEach(b=>b.classList.remove('on'))});
-let buf='';document.addEventListener('keydown',e=>{if(e.key.length===1){buf=(buf+e.key).slice(-4);if(buf==='8304')unlockOP()}});
-</script><script>(function(){var B='https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.4/assets/minecraft/textures/';var T={'Obsidiana':'block/obsidian.png','Fragmento de eco':'item/echo_shard.png','Pólvora':'item/gunpowder.png','TNT':'block/tnt_side.png','TNT del Eclipse':'block/tnt_side.png','Cuerda':'item/string.png','Vara de blaze':'item/blaze_rod.png','Arco':'item/bow.png','Arco de Fuego':'item/bow.png','Bloque de magma':'block/magma.png','Lingote de netherita':'item/netherite_ingot.png','Fragmento de amatista':'item/amethyst_shard.png','Cuerno de cabra':'item/goat_horn.png','Cuerno de Nocthar':'item/goat_horn.png','Obsidiana llorona':'block/crying_obsidian.png','Bloque del Eclipse':'block/crying_obsidian.png','Lingote de cobre':'item/copper_ingot.png','Lingote de hierro':'item/iron_ingot.png','Lingote de oro':'item/gold_ingot.png','Llave de cobre':'item/trial_key.png','Llave de plata':'item/trial_key.png','Llave de oro':'item/trial_key.png','Llave del Eclipse':'item/ominous_trial_key.png','Núcleo Lunar':'item/nether_star.png','Libro de Leyenda':'item/enchanted_book.png','Resto de netherita':'item/netherite_scrap.png','Llave de Cobre':'item/trial_key.png','Llave de Plata':'item/trial_key.png','Llave de Oro':'item/trial_key.png','Llave de Eclipse':'item/ominous_trial_key.png'};function cls(n){if(n.indexOf('Fuego')>-1)return' fire';if(n.indexOf('Eclipse')>-1||n.indexOf('Nocthar')>-1||n.indexOf('Lunar')>-1||n.indexOf('Leyenda')>-1)return' glow';if(n.indexOf('obre')>-1)return' copper';if(n.indexOf('lata')>-1)return' silver';if(n.indexOf('Oro')>-1||n.indexOf(' oro')>-1)return' gold';return''}document.querySelectorAll('.recipe').forEach(function(r){var names=[];r.querySelectorAll('.craft div').forEach(function(d){var s=d.querySelector('small');if(s&&names.indexOf(s.textContent.trim())<0)names.push(s.textContent.trim())});var res=r.querySelector('.result small');var p=document.createElement('p');p.className='legend';p.textContent='Ingredientes: '+names.join(' + ')+(res?'  →  '+res.textContent.trim():'')+'  ·  pasa el ratón sobre cada hueco para ver su nombre';r.parentNode.insertBefore(p,r.nextSibling)});document.querySelectorAll('.craft div,.result').forEach(function(el){var s=el.querySelector('small');if(!s)return;var full=s.textContent.trim();var parts=full.split('×');var name=parts[0].trim();var tex=T[name];if(!tex)return;el.title=full;el.setAttribute('aria-label',full);el.innerHTML='<img class="mc'+cls(name)+'" src="'+B+tex+'" alt="'+name+'" loading="lazy">'+(parts[1]?'<span class="count">'+parts[1].trim()+'</span>':'')});document.querySelectorAll('[data-tex]').forEach(function(el){el.innerHTML='<img class="mc '+(el.getAttribute('data-cls')||'')+'" src="'+B+el.getAttribute('data-tex')+'" alt="'+(el.getAttribute('data-name')||'')+'" loading="lazy">';el.title=el.getAttribute('data-name')||''});var jefes=document.querySelector('section[data-t*="Jefes"]');if(jefes){var hero=document.createElement('div');hero.className='card bosshero';hero.innerHTML='<h3>🐲 El boss único: Zhyra</h3><p>Zhyra es el boss único y principal del servidor: arena nocturna, barra de jefe, fases y esbirros. Solo muere con la <b>TNT del Eclipse</b>. Shenron y Nocthar son jefes especiales, cada uno con su debilidad.</p>';jefes.insertBefore(hero,jefes.firstChild)}})();</script></body></html>
+var TEX='https://raw.githubusercontent.com/InventiveTalentDev/minecraft-assets/1.21.4/assets/minecraft/textures/';
+var ING={
+tnt:['block/tnt_side.png','TNT'],obs:['block/obsidian.png','Obsidiana'],cri:['block/crying_obsidian.png','Obsidiana llorona'],
+gun:['item/gunpowder.png','Pólvora'],blaze:['item/blaze_rod.png','Vara de blaze'],str:['item/string.png','Hilo'],mag:['block/magma.png','Bloque de magma'],
+star:['item/nether_star.png','Estrella del Nether'],horn:['item/goat_horn.png','Cuerno de cabra'],echo:['item/echo_shard.png','Fragmento de eco'],
+ame:['item/amethyst_shard.png','Fragmento de amatista'],net:['item/netherite_ingot.png','Lingote de netherita'],cop:['item/copper_ingot.png','Lingote de cobre'],
+iro:['item/iron_ingot.png','Lingote de hierro'],gol:['item/gold_ingot.png','Lingote de oro'],dia:['item/diamond.png','Diamante'],
+gd:['item/glowstone_dust.png','Polvo de glowstone'],pri:['item/prismarine_crystals.png','Cristales de prismarino'],glow:['block/glowstone.png','Piedra luminosa'],
+ameb:['block/amethyst_block.png','Bloque de amatista'],bre:['item/breeze_rod.png','Vara de brisa'],heavy:['item/heavy_core.png','Núcleo pesado'],
+sea:['item/heart_of_the_sea.png','Corazón del mar'],bow:['item/bow.png','Arco'],cross:['item/crossbow_standby.png','Ballesta'],
+tri:['item/trident.png','Tridente'],mace:['item/mace.png','Maza'],shield:['item/shield.png','Escudo'],
+nsw:['item/netherite_sword.png','Espada de netherita'],dsw:['item/diamond_sword.png','Espada de diamante'],
+nax:['item/netherite_axe.png','Hacha de netherita'],dax:['item/diamond_axe.png','Hacha de diamante'],
+nhe:['item/netherite_helmet.png','Casco de netherita'],nch:['item/netherite_chestplate.png','Pechera de netherita'],
+nle:['item/netherite_leggings.png','Pantalones de netherita'],nbo:['item/netherite_boots.png','Botas de netherita'],
+dhe:['item/diamond_helmet.png','Casco de diamante'],dch:['item/diamond_chestplate.png','Pechera de diamante'],
+dle:['item/diamond_leggings.png','Pantalones de diamante'],dbo:['item/diamond_boots.png','Botas de diamante']};
+function E(base,extra){return ['echo','cri','echo','cri',base,'cri','echo',extra||'net','echo']}
+function A(base,extra){return ['ame','gd','ame','gd',base,'gd','ame',extra||'dia','ame']}
+var REC=[
+['Clásicos de Zhyra','🧨 TNT del Eclipse','block/tnt_side.png','glow','Lo único que mata a Zhyra. Crafteo caro.',['obs','echo','obs','gun','tnt','gun','obs','echo','obs']],
+['','🏹 Arco de Fuego','item/bow.png','glow','Lo único que mata a Shenron. Arma 1 de 8.',['str','blaze','mag','str','bow','mag','str','blaze','mag']],
+['','📯 Cuerno de Nocthar','item/goat_horn.png','glow','Invoca a Nocthar de noche; solo muere con este cuerno.',['echo','star','echo','obs','horn','obs','echo','obs','echo']],
+['','⬛ Bloque del Eclipse ×3','block/crying_obsidian.png','glow','Bloque decorativo oscuro. Salen 3.',['obs','cri','obs','cri','star','cri','obs','cri','obs']],
+['','🗝️ Llave de Cobre','item/trial_key.png','','Abre cofres de cueva de cobre.',['cop','ame','cop','ame','cop','ame','cop','ame','cop']],
+['','🗝️ Llave de Plata','item/trial_key.png','aurora','Abre cofres de cueva de plata.',['iro','ame','iro','ame','iro','ame','iro','ame','iro']],
+['','🗝️ Llave de Oro','item/trial_key.png','glow','Abre cofres de cueva de oro.',['gol','ame','gol','ame','gol','ame','gol','ame','gol']],
+['','🗝️ Llave del Eclipse','item/ominous_trial_key.png','glow','Abre los cofres del Eclipse, los mejores.',['net','cri','net','cri','ame','cri','net','cri','net']],
+['⚔️ Armas nuevas (con el Arco de Fuego son 8)','🌑 Espada del Eclipse','item/netherite_sword.png','glow','Arma 2 de 8. Daño nocturno máximo.',E('nsw')],
+['','🌅 Espada de la Aurora','item/diamond_sword.png','aurora','Arma 3 de 8. Filosa y luminosa.',A('dsw')],
+['','🌑 Hacha del Eclipse','item/netherite_axe.png','glow','Arma 4 de 8. Golpes pesados.',E('nax')],
+['','🌅 Hacha de la Aurora','item/diamond_axe.png','aurora','Arma 5 de 8. Golpes pesados de aurora.',A('dax')],
+['','🌑 Ballesta del Eclipse','item/crossbow_standby.png','glow','Arma 6 de 8. Distancia nocturna.',E('cross')],
+['','🌅 Tridente de la Aurora','item/trident.png','aurora','Arma 7 de 8. Dominio del agua.',['ame','sea','ame','pri','tri','pri','ame','gd','ame']],
+['','🌑 Maza del Eclipse','item/mace.png','glow','Arma 8 de 8. Caída mortal.',['echo','heavy','echo','cri','mace','cri','echo','bre','echo']],
+['🛡️ Armadura del Eclipse','🌑 Casco del Eclipse','item/netherite_helmet.png','glow','Set Eclipse 1 de 4.',E('nhe')],
+['','🌑 Pechera del Eclipse','item/netherite_chestplate.png','glow','Set Eclipse 2 de 4.',E('nch')],
+['','🌑 Pantalones del Eclipse','item/netherite_leggings.png','glow','Set Eclipse 3 de 4.',E('nle')],
+['','🌑 Botas del Eclipse','item/netherite_boots.png','glow','Set Eclipse 4 de 4.',E('nbo')],
+['🌅 Armadura de la Aurora','🌅 Casco de la Aurora','item/diamond_helmet.png','aurora','Set Aurora 1 de 4.',A('dhe')],
+['','🌅 Pechera de la Aurora','item/diamond_chestplate.png','aurora','Set Aurora 2 de 4.',A('dch')],
+['','🌅 Pantalones de la Aurora','item/diamond_leggings.png','aurora','Set Aurora 3 de 4.',A('dle')],
+['','🌅 Botas de la Aurora','item/diamond_boots.png','aurora','Set Aurora 4 de 4.',A('dbo')],
+['🛡️ Escudo, bloques e items','🛡️ Escudo del Eclipse','item/shield.png','glow','Escudo nocturno con amatista de aurora.',['cri','ame','cri','ame','shield','ame','cri','net','cri']],
+['','🌅 Bloque de la Aurora ×3','block/amethyst_block.png','aurora','Bloque luminoso. Salen 3.',['ame','glow','ame','glow','ameb','glow','ame','glow','ame']],
+['','🏮 Farol del Eclipse','block/sea_lantern.png','glow','Luz fría para bases nocturnas.',['cri','glow','cri','glow','pri','glow','cri','glow','cri']],
+['','🌑 Lingote del Eclipse','item/netherite_ingot.png','glow','Material nocturno.',['echo','cri','echo','cri','net','cri','echo','cri','echo']],
+['','🌅 Lingote de la Aurora','item/gold_ingot.png','aurora','Material luminoso.',['ame','gd','ame','gd','gol','gd','ame','gd','ame']]
+];
+var out='';
+REC.forEach(function(r,i){
+ if(r[0])out+='<div class="card"><h3>'+r[0]+'</h3></div>';
+ var cells=r[5].map(function(k){var g=ING[k];return '<div title="'+g[1]+'"><img class="mc" alt="'+g[1]+'" src="'+TEX+g[0]+'"><small>'+g[1]+'</small></div>'}).join('');
+ var names=[];r[5].forEach(function(k){if(names.indexOf(ING[k][1])<0)names.push(ING[k][1])});
+ out+='<div class="card"><h3><span class="num">'+(i+1)+'/28</span> '+r[1]+'</h3><p>'+r[4]+'</p>'
+ +'<div class="recipe"><img class="mesa" alt="Mesa de crafteo" src="'+TEX+'block/crafting_table_top.png"><div class="craftwrap"><div class="craft">'+cells+'</div><div class="arrow">➜</div>'
+ +'<div class="result" title="'+r[1]+'"><img class="mc '+r[3]+'" alt="'+r[1]+'" src="'+TEX+r[2]+'"><small>'+r[1]+'</small></div></div></div>'
+ +'<p class="ing">Ingredientes: '+names.join(' · ')+'</p></div>';
+});
+document.getElementById('recipes').innerHTML=out;
+var secs=[].slice.call(document.querySelectorAll('section')),tabs=document.getElementById('tabs');
+secs.forEach(function(s,i){var b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=function(){show(i)};tabs.appendChild(b)});
+function show(i){secs.forEach(function(s,j){s.classList.toggle('on',i===j)});[].slice.call(tabs.children).forEach(function(b,j){b.classList.toggle('on',i===j)});window.scrollTo(0,0)}
+show(0);
+document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();if(!q)return;
+ for(var i=0;i<secs.length;i++){if(secs[i].textContent.toLowerCase().indexOf(q)>-1){show(i);return}}});
+</script></body></html>
