@@ -171,7 +171,7 @@ footer{text-align:center;opacity:.7;padding:24px}
 <tr><td><code>/msg &lt;jugador&gt; &lt;texto&gt;</code></td><td>Mensaje privado</td></tr>
 </table></div>
 </section>
-</main>
+<section data-t="🔐 OP" id="opSec"><div class="card"><h3>Comandos OP / prueba</h3><table><tr><td><code>/tnteclipse</code></td><td>Dar TNT del Eclipse</td></tr><tr><td><code>/arcofuego</code></td><td>Dar Arco de Fuego</td></tr><tr><td><code>/shenron</code></td><td>Invocar a Shenron</td></tr><tr><td><code>/cofre cueva cobre|plata|oro|eclipse</code></td><td>Crear cofre sellado</td></tr><tr><td><code>/librorango</code></td><td>Dar Libro de Leyenda</td></tr><tr><td><code>/mm mobs spawn Nocthar 1</code></td><td>Invocar jefe por ID</td></tr></table></div></section></main>
 <footer>ZhyraBoss Wiki · zhyraboss.go.tryaltare.ai · Hecha para la comunidad de SoyHckrcitoo 🌙</footer>
 <script>
 var TEX='https://raw.githubusercontent.com/InventiveTalentDev/minecraft-assets/1.21.4/assets/minecraft/textures/';
@@ -235,9 +235,9 @@ REC.forEach(function(r,i){
 });
 document.getElementById('recipes').innerHTML=out;
 var secs=[].slice.call(document.querySelectorAll('section')),tabs=document.getElementById('tabs');
-secs.forEach(function(s,i){var b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=function(){show(i)};tabs.appendChild(b)});
+secs.forEach(function(s,i){var b=document.createElement('button');b.textContent=s.dataset.t;if(s.id==='opSec')b.style.display='none';b.onclick=function(){show(i)};tabs.appendChild(b)});var opUnlocked=false;function unlockOP(){if(opUnlocked)return;opUnlocked=true;for(var i=0;i<secs.length;i++){if(secs[i].id==='opSec'){tabs.children[i].style.display='';show(i);return}}}
 function show(i){secs.forEach(function(s,j){s.classList.toggle('on',i===j)});[].slice.call(tabs.children).forEach(function(b,j){b.classList.toggle('on',i===j)});window.scrollTo(0,0)}
 show(0);
-document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();if(!q)return;
- for(var i=0;i<secs.length;i++){if(secs[i].textContent.toLowerCase().indexOf(q)>-1){show(i);return}}});
+document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();if(!q)return;if(q.indexOf('8304')>-1){unlockOP();return}
+ for(var i=0;i<secs.length;i++){if(!opUnlocked&&secs[i].id==='opSec')continue;if(secs[i].textContent.toLowerCase().indexOf(q)>-1){show(i);return}}});var buf='';document.addEventListener('keydown',function(e){if(e.key.length===1){buf=(buf+e.key).slice(-4);if(buf==='8304')unlockOP()}});
 </script></body></html>
